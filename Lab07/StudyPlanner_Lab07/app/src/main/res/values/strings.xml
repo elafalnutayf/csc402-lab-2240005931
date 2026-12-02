@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Study Planner</string>
+    <string name="greeting">Hello, student!</string>
+    <string name="progress">%1$d of %2$d done</string>
+    <string name="task_details">Task details</string>
+    <string name="task_missing">Task unavailable</string>
+    <string name="back">Back</string>
+    <string name="share_task">Share task</string>
+    <string name="share_text">%1$s — %2$s</string>
+    <string name="mark_done">Mark %1$s as done</string>
+    <string name="mark_incomplete">Mark %1$s as incomplete</string>
+</resources>
