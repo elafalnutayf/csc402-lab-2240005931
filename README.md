@@ -48,4 +48,9 @@ The home screen displays five study tasks using a reusable `TaskItem`. Tapping a
 
 The Today screen saves study tasks in a local Room database. Users can add a task, mark it as done, and reopen the app with their tasks and checkmarks still in place. The **Clear done** button removes completed tasks and keeps unfinished tasks in their original order. `TodayViewModel` observes a `Flow` from `TaskRepository`, so the list updates whenever the database changes.
 
+### Lecture 12 – Focus Banner and Daily Reminder
+
+The Today screen shows a focus banner when airplane mode is on and a charging banner when the device is plugged in. WorkManager schedules a daily reminder when the battery is not low. The worker counts unfinished tasks in Room and sends a notification only if at least one task remains. The **Remind me** button schedules a one-time reminder with a 10-second delay so the feature can be tested after closing the app.
+
+
 
